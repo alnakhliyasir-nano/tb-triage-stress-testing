@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='524.41pt' height='269.29pt' viewBox='0 0 524.41 269.29'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw1MjQuNDF8MC4wMHwyNjkuMjk='>
+    <rect x='0.00' y='0.00' width='524.41' height='269.29' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw1MjQuNDF8MC4wMHwyNjkuMjk=)'>
+<rect x='0.000000000000064' y='0.00' width='524.41' height='269.29' style='stroke-width: 1.45; stroke: none; fill: #FFFFFF;' />
+</g>
+<defs>
+  <clipPath id='cpNDcuMDF8NTE0LjQ1fDk2LjU5fDIzMC43Nw=='>
+    <rect x='47.01' y='96.59' width='467.43' height='134.18' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpNDcuMDF8NTE0LjQ1fDk2LjU5fDIzMC43Nw==)'>
+<polyline points='47.01,230.77 514.45,230.77 ' style='stroke-width: 0.75; stroke: #E0E0E0; stroke-linecap: butt;' />
+<polyline points='47.01,192.43 514.45,192.43 ' style='stroke-width: 0.75; stroke: #E0E0E0; stroke-linecap: butt;' />
+<polyline points='47.01,154.09 514.45,154.09 ' style='stroke-width: 0.75; stroke: #E0E0E0; stroke-linecap: butt;' />
+<polyline points='47.01,115.76 514.45,115.76 ' style='stroke-width: 0.75; stroke: #E0E0E0; stroke-linecap: butt;' />
+<rect x='103.32' y='121.12' width='65.87' height='109.65' style='stroke-width: 1.45; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #4A5A6A;' />
+<rect x='179.81' y='121.89' width='65.87' height='108.88' style='stroke-width: 1.45; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C4A882;' />
+<rect x='315.79' y='134.92' width='65.87' height='95.84' style='stroke-width: 1.45; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #4A5A6A;' />
+<rect x='392.28' y='134.16' width='65.87' height='96.61' style='stroke-width: 1.45; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C4A882;' />
+<text x='136.25' y='116.44' text-anchor='middle' style='font-size: 13.09px; font-family: "Arial";' textLength='25.48px' lengthAdjust='spacingAndGlyphs'>1.43</text>
+<text x='212.74' y='117.21' text-anchor='middle' style='font-size: 13.09px; font-family: "Arial";' textLength='25.48px' lengthAdjust='spacingAndGlyphs'>1.42</text>
+<text x='348.72' y='130.24' text-anchor='middle' style='font-size: 13.09px; font-family: "Arial";' textLength='25.48px' lengthAdjust='spacingAndGlyphs'>1.25</text>
+<text x='425.21' y='129.48' text-anchor='middle' style='font-size: 13.09px; font-family: "Arial";' textLength='25.48px' lengthAdjust='spacingAndGlyphs'>1.26</text>
+</g>
+<g clip-path='url(#cpMC4wMHw1MjQuNDF8MC4wMHwyNjkuMjk=)'>
+<text x='40.29' y='235.07' text-anchor='end' style='font-size: 12.00px;fill: #4D4D4D; font-family: "Arial";' textLength='16.67px' lengthAdjust='spacingAndGlyphs'>0.0</text>
+<text x='40.29' y='196.73' text-anchor='end' style='font-size: 12.00px;fill: #4D4D4D; font-family: "Arial";' textLength='16.67px' lengthAdjust='spacingAndGlyphs'>0.5</text>
+<text x='40.29' y='158.39' text-anchor='end' style='font-size: 12.00px;fill: #4D4D4D; font-family: "Arial";' textLength='16.67px' lengthAdjust='spacingAndGlyphs'>1.0</text>
+<text x='40.29' y='120.05' text-anchor='end' style='font-size: 12.00px;fill: #4D4D4D; font-family: "Arial";' textLength='16.67px' lengthAdjust='spacingAndGlyphs'>1.5</text>
+<polyline points='47.01,230.77 514.45,230.77 ' style='stroke-width: 1.07; stroke: #595959; stroke-linecap: butt;' />
+<polyline points='174.50,234.50 174.50,230.77 ' style='stroke-width: 0.85; stroke: #595959; stroke-linecap: butt;' />
+<polyline points='386.96,234.50 386.96,230.77 ' style='stroke-width: 0.85; stroke: #595959; stroke-linecap: butt;' />
+<text x='174.50' y='249.83' text-anchor='middle' style='font-size: 12.00px;fill: #4D4D4D; font-family: "Arial";' textLength='36.69px' lengthAdjust='spacingAndGlyphs'>Core-5</text>
+<text x='174.50' y='262.79' text-anchor='middle' style='font-size: 12.00px;fill: #4D4D4D; font-family: "Arial";' textLength='42.69px' lengthAdjust='spacingAndGlyphs'>5 genes</text>
+<text x='386.96' y='249.83' text-anchor='middle' style='font-size: 12.00px;fill: #4D4D4D; font-family: "Arial";' textLength='44.69px' lengthAdjust='spacingAndGlyphs'>Stable-7</text>
+<text x='386.96' y='262.79' text-anchor='middle' style='font-size: 12.00px;fill: #4D4D4D; font-family: "Arial";' textLength='42.69px' lengthAdjust='spacingAndGlyphs'>7 genes</text>
+<text transform='translate(16.72,163.68) rotate(-90)' text-anchor='middle' style='font-size: 15.00px;fill: #404040; font-family: "Arial";' textLength='150.97px' lengthAdjust='spacingAndGlyphs'>independent directions</text>
+<rect x='198.51' y='57.86' width='15.35' height='15.35' style='stroke-width: 1.45; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #4A5A6A;' />
+<rect x='292.10' y='57.86' width='15.35' height='15.35' style='stroke-width: 1.45; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C4A882;' />
+<text x='222.29' y='69.83' style='font-size: 12.00px; font-family: "Arial";' textLength='61.38px' lengthAdjust='spacingAndGlyphs'>unweighted</text>
+<text x='315.89' y='69.83' style='font-size: 12.00px; font-family: "Arial";' textLength='48.03px' lengthAdjust='spacingAndGlyphs'>weighted</text>
+<text x='47.01' y='39.10' style='font-size: 13.50px;fill: #666666; font-family: "Arial";' textLength='393.84px' lengthAdjust='spacingAndGlyphs'>and the advantage survives weighting by each gene's contribution</text>
+<text x='47.01' y='18.33' style='font-size: 17.25px; font-weight: bold;fill: #262626; font-family: "Arial";' textLength='387.31px' lengthAdjust='spacingAndGlyphs'>Core-5 spans more directions with fewer genes</text>
+</g>
+</g>
+</svg>
